@@ -1,0 +1,27 @@
+div {
+    height: 200px;
+    width: 200px;
+    border-color: black;
+    border-style: solid;
+}
+
+.um { 
+    background-color: cadetblue;
+    border-width: 10px;
+    padding: 20px;
+}
+
+.dois {
+    background-color: gold;
+    border-top-width: 20px;
+    border-bottom-width: 20px;
+    border-left-width: 10px;
+    border-right-width: 10px;
+    margin-left: 260px;
+}
+
+.tres {
+    background-color: indianred;
+    border-width: 10px;
+    margin-left: 40px;
+}
